@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}Hoofdpagina{% endblock %} 
+{% block content %}
+<br />
+<table class="table tavle-dark table-striped">
+    <thead>
+        <tr>
+            <td scope="col">Naam</td><td scope="col">Straat naam</td><td scope="col">Postcode</td><td scope="col">Woonplaats</td><td scope="col">Telefoon</td><td scope="col">E-mail</td>
+        </tr>
+    </thead>
+    <tbody>
+        {% for c in contacts %}
+        <tr>
+            <td>{{c.name}}</td><td>{{c.street}} {{c.number}}</td><td>{{c.zipcode}}</td><td>{{c.city}}</td><td>{{c.tel}}</td><td>{{c.email}}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}

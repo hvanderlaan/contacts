@@ -1,0 +1,4 @@
+.venv/
+contacts/.env
+contacts/__pycache__
+instance/

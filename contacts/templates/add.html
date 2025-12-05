@@ -1,0 +1,80 @@
+{% extends "base.html" %}
+{% block title %}Maak een nieuw contact aan{% endblock %}
+{% block
+content %}
+<form method="POST">
+  <h3 align="center">Maak een nieuw contact aan.</h3>
+  <div class="form-group">
+    <label for="email">Naam</label>
+    <input
+      type="text"
+      class="form-control"
+      id="name"
+      name="name"
+      placeholder="Geef een naam op"
+    />
+  </div>
+  <div class="form-group">
+    <label for="email">Straatnaam</label>
+    <input
+      type="text"
+      class="form-control"
+      id="street"
+      name="street"
+      placeholder="Geef een straatnaam op"
+    />
+  </div>
+  <div class="form-group">
+    <label for="email">Huisnummer</label>
+    <input
+      type="text"
+      class="form-control"
+      id="number"
+      name="number"
+      placeholder="Geef een huisnummer op"
+    />
+  </div>
+  <div class="form-group">
+    <label for="email">Postcode</label>
+    <input
+      type="text"
+      class="form-control"
+      id="zipcode"
+      name="zipcode"
+      placeholder="Geef een postcode op"
+    />
+  </div>
+  <div class="form-group">
+    <label for="email">Woonplaats</label>
+    <input
+      type="text"
+      class="form-control"
+      id="city"
+      name="city"
+      placeholder="Geef een woonplaats op"
+    />
+  </div>
+  <div class="form-group">
+    <label for="email">Telefoon</label>
+    <input
+      type="text"
+      class="form-control"
+      id="tel"
+      name="tel"
+      placeholder="Geef een telefoonnummer op"
+    />
+    <div class="form-group">
+    <label for="email">E-mail</label>
+    <input
+      type="email"
+      class="form-control"
+      id="email"
+      name="email"
+      placeholder="Geef een e-mail adres op"
+    />
+  </div>
+  </div>
+  <br />
+  <button type="submit" class="btn btn-primary">Aanmaken</button>
+</form>
+{% endblock %}

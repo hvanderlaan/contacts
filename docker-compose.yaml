@@ -1,0 +1,9 @@
+services:
+  adressen:
+    image: hvanderlaan/contacts-arm64
+    build: ./
+    container_name: adressen
+    volumes:
+      - ~/Projects/python/contacts/:/app
+    ports:
+      - 8080:8080
