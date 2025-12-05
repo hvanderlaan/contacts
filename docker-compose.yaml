@@ -3,6 +3,7 @@ services:
     image: hvanderlaan/contacts-arm64
     build: ./
     container_name: adressen
+    restart: unless-stopped
     volumes:
       - ~/Projects/python/contacts/:/app
     ports:
